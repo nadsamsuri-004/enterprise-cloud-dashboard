@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Backups | CloudManager{% endblock %}{% block page_heading %}Backup Management{% endblock %}
+{% block content %}<div class="page-intro"><h1>Backup Management</h1><p>Check the status and storage location of backup records.</p></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>Backup name</th><th>Date</th><th>Status</th><th>Storage location</th></tr></thead><tbody>
+{% for b in backups %}<tr><td class="strong">{{ b.backup_name }}</td><td>{{ b.backup_date.strftime('%d %b %Y %H:%M') }}</td><td><span class="status {{ b.status|lower }}">{{ b.status }}</span></td><td>{{ b.storage_location }}</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Security Alerts | CloudManager{% endblock %}{% block page_heading %}Security Alerts{% endblock %}
+{% block content %}<div class="page-intro"><h1>Security Alerts</h1><p>Review unusual activities and recorded security warnings.</p></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>Alert</th><th>Description</th><th>Severity</th><th>Date</th><th>Status / Action</th></tr></thead><tbody>
+{% for a in alerts %}<tr><td class="strong">{{ a.alert_type }}</td><td>{{ a.description }}</td><td><span class="status {{ a.severity|lower }}">{{ a.severity }}</span></td><td>{{ a.created_at.strftime('%d %b %Y %H:%M') }}</td><td>{% if a.status == 'New' %}<form method="post" action="{{ url_for('review_alert', alert_id=a.id) }}"><button class="small-button" type="submit">Mark reviewed</button></form>{% else %}<span class="status completed">Reviewed</span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}
