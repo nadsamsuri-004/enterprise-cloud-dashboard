@@ -1,6 +1,0 @@
-{% extends "base.html" %}{% block title %}Cloud Costs | CloudManager{% endblock %}{% block page_heading %}Cloud Cost Monitoring{% endblock %}
-{% block content %}<div class="page-intro"><h1>Cloud Cost Monitoring</h1><p>Review estimated costs for the listed cloud resources.</p></div>
-<div class="stat-card cost-total"><div class="stat-top"><span>Total estimated cost</span><span class="stat-icon amber">＄</span></div><div class="stat-value">RM {{ "%.2f"|format(total_cost) }}</div><div class="stat-note">Demonstration values only — not an AWS bill.</div></div>
-<div class="panel"><div class="table-wrap"><table><thead><tr><th>Resource</th><th>Resource type</th><th>Estimated cost</th><th>Recorded date</th></tr></thead><tbody>
-{% for e in expenses %}<tr><td class="strong">{{ e.resource_name }}</td><td>{{ e.resource_type }}</td><td>RM {{ "%.2f"|format(e.estimated_cost) }}</td><td>{{ e.recorded_date.strftime('%d %b %Y') }}</td></tr>{% endfor %}
-</tbody></table></div></div>{% endblock %}
