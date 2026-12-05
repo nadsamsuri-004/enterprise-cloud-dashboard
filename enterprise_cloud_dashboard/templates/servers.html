@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Servers | CloudManager{% endblock %}{% block page_heading %}Server Monitoring{% endblock %}
+{% block content %}<div class="page-intro"><h1>Server Monitoring</h1><p>Review the status and resource usage of registered servers.</p></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>Server name</th><th>Status</th><th>CPU usage</th><th>Memory usage</th><th>Storage usage</th><th>Last updated</th></tr></thead><tbody>
+{% for s in servers %}<tr><td class="strong">{{ s.name }}</td><td><span class="status {{ s.status|lower|replace(' ','-') }}">{{ s.status }}</span></td><td>{{ s.cpu }}%</td><td>{{ s.memory }}%</td><td>{{ s.storage }}%</td><td>{{ s.updated_at.strftime('%d %b %Y %H:%M') }}</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}

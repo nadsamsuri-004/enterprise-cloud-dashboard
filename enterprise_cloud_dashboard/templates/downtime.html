@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Downtime Reports | CloudManager{% endblock %}{% block page_heading %}Downtime Reports{% endblock %}
+{% block content %}<div class="page-intro"><h1>Downtime Reports</h1><p>Review recorded service interruptions and their duration.</p></div>
+<div class="stat-card cost-total"><div class="stat-top"><span>Total recorded downtime</span><span class="stat-icon red">◷</span></div><div class="stat-value">{{ total_minutes }} minutes</div><div class="stat-note">Based on demonstration incident records.</div></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>Server</th><th>Description</th><th>Duration</th><th>Date</th></tr></thead><tbody>
+{% for i in incidents %}<tr><td class="strong">{{ i.server_name }}</td><td>{{ i.description }}</td><td>{{ i.duration_minutes }} minutes</td><td>{{ i.incident_date.strftime('%d %b %Y %H:%M') }}</td></tr>{% endfor %}
+</tbody></table></div></div>{% endblock %}

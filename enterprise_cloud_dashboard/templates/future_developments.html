@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Future Developments | CloudManager{% endblock %}
+{% block page_heading %}Future Developments{% endblock %}
+{% block content %}
+<div class="page-intro">
+  <h1>Future Developments in Enterprise Cloud</h1>
+  <p>Proposed improvements that can strengthen IT managed services as the organisation grows.</p>
+</div>
+
+<div class="future-note">
+  <strong>Roadmap concept</strong>
+  <span>These capabilities are proposed future enhancements. They are not currently implemented or connected to live cloud services in this student prototype.</span>
+</div>
+
+<div class="future-grid">
+  <article class="future-card">
+    <div class="future-icon">✦</div><span class="future-tag">01 · INTELLIGENCE</span>
+    <h2>AI-Powered Monitoring</h2>
+    <p>Use machine learning to identify unusual resource patterns and highlight potential issues before they affect users.</p>
+    <div class="future-outcome"><b>Expected benefit</b><span>Earlier detection and faster incident response.</span></div>
+  </article>
+  <article class="future-card">
+    <div class="future-icon">↻</div><span class="future-tag">02 · AUTOMATION</span>
+    <h2>Automated IT Management</h2>
+    <p>Automate routine tasks such as scheduled backups, patching, alert escalation and approved maintenance workflows.</p>
+    <div class="future-outcome"><b>Expected benefit</b><span>Less repetitive manual work and more consistent operations.</span></div>
+  </article>
+  <article class="future-card">
+    <div class="future-icon">☁</div><span class="future-tag">03 · CLOUD STRATEGY</span>
+    <h2>Hybrid &amp; Multi-Cloud Management</h2>
+    <p>Extend the dashboard to provide a unified view of services running across on-premises infrastructure and multiple cloud providers.</p>
+    <div class="future-outcome"><b>Expected benefit</b><span>Centralised visibility and more flexible infrastructure choices.</span></div>
+  </article>
+  <article class="future-card">
+    <div class="future-icon">◇</div><span class="future-tag">04 · SECURITY</span>
+    <h2>Advanced Cloud Security</h2>
+    <p>Introduce role-based access control, stronger identity checks, security event correlation and continuous configuration reviews.</p>
+    <div class="future-outcome"><b>Expected benefit</b><span>Improved governance and reduced security exposure.</span></div>
+  </article>
+  <article class="future-card">
+    <div class="future-icon">⌁</div><span class="future-tag">05 · RELIABILITY</span>
+    <h2>Predictive Maintenance</h2>
+    <p>Analyse historical performance and incident trends to estimate when a service may need attention.</p>
+    <div class="future-outcome"><b>Expected benefit</b><span>Fewer unexpected disruptions and improved service availability.</span></div>
+  </article>
+  <article class="future-card roadmap-card">
+    <span class="future-tag">IMPLEMENTATION ROADMAP</span>
+    <h2>Suggested next steps</h2>
+    <ol>
+      <li><b>Connect real cloud data</b><span>Integrate provider monitoring APIs and validate metrics.</span></li>
+      <li><b>Strengthen the platform</b><span>Add secure user roles, audit logs and persistent managed storage.</span></li>
+      <li><b>Introduce automation</b><span>Start with controlled backup and alert workflows.</span></li>
+      <li><b>Add intelligent insights</b><span>Evaluate anomaly detection and predictive analytics.</span></li>
+    </ol>
+  </article>
+</div>
+{% endblock %}
